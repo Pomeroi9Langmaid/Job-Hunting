@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="trends.css" />
     <link rel="stylesheet" href="premium-ui.css" />
     <link rel="stylesheet" href="calm-ui.css" />
+    <link rel="stylesheet" href="relationship-snapshot.css" />
   </head>
   <body>
     <main class="page-shell">
@@ -28,6 +29,25 @@
           <strong id="last-updated">Loading</strong>
         </div>
       </header>
+
+
+      <section class="relationship-snapshot" aria-labelledby="relationship-snapshot-title">
+        <div class="relationship-snapshot-heading">
+          <div>
+            <p class="eyebrow">RELATIONSHIP PIPELINE</p>
+            <h2 id="relationship-snapshot-title">Opportunity status</h2>
+          </div>
+          <p class="relationship-snapshot-updated" id="relationship-snapshot-date">Verified snapshot</p>
+        </div>
+        <p class="relationship-snapshot-copy">A separate view of selected professional relationships, not the application outcome or vacancy status shown below.</p>
+        <div class="relationship-snapshot-grid" id="relationship-snapshot-grid" aria-live="polite">
+          <div class="relationship-stage"><span class="relationship-stage-count" data-relationship-stage="HOT">—</span><strong>HOT</strong><small>Active discussion / next step</small></div>
+          <div class="relationship-stage"><span class="relationship-stage-count" data-relationship-stage="WARM">—</span><strong>WARM</strong><small>Genuine contact, no defined role</small></div>
+          <div class="relationship-stage"><span class="relationship-stage-count" data-relationship-stage="FUTURE">—</span><strong>FUTURE</strong><small>Revisit when timing makes sense</small></div>
+          <div class="relationship-stage"><span class="relationship-stage-count" data-relationship-stage="CLOSED">—</span><strong>CLOSED</strong><small>Current opportunity finished</small></div>
+        </div>
+        <p class="relationship-snapshot-footnote" id="relationship-snapshot-footnote">Private correspondence, names and next-action details are retained outside this public site. Counts are a dated, manually verified subset.</p>
+      </section>
 
       <details class="insights-disclosure search-patterns-disclosure">
         <summary>
@@ -124,6 +144,7 @@
     <script src="sector-normalisation.js"></script>
     <script src="role-overrides.js" defer></script>
     <script src="app.js" defer></script>
+    <script src="relationship-snapshot.js" defer></script>
     <script src="trends.js" defer></script>
     <script src="analytics.js" defer></script>
     <script src="calm-dashboard.js" defer></script>

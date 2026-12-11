@@ -1,0 +1,22 @@
+.relationship-snapshot {
+  border: 1px solid var(--line, #dde4ed);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+  background: #fff;
+}
+.relationship-snapshot-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.relationship-snapshot-heading h2 { margin: 0; font-size: 1.35rem; letter-spacing: -.025em; }
+.relationship-snapshot-updated { margin: 0; color: var(--muted, #677386); font-size: .79rem; }
+.relationship-snapshot-copy { font-size: .9rem; color: var(--muted, #677386); margin: 11px 0 16px; }
+.relationship-snapshot-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.relationship-stage { padding: 16px; border: 1px solid var(--line, #dde4ed); border-radius: 11px; display: flex; flex-direction: column; gap: 4px; background: #fafbfd; }
+.relationship-stage-count { font-size: 1.9rem; line-height: 1.15; font-weight: 800; color: var(--navy, #15243d); font-variant-numeric: tabular-nums; }
+.relationship-stage strong { font-size: .78rem; letter-spacing: .075em; color: var(--ink, #1b2433); }
+.relationship-stage small { color: var(--muted, #677386); font-size: .78rem; line-height: 1.4; }
+.relationship-snapshot-footnote { color: var(--muted, #677386); font-size: .76rem; margin: 14px 0 0; }
+@media (max-width: 700px) {
+  .relationship-snapshot { padding: 18px; }
+  .relationship-snapshot-heading { align-items: flex-start; flex-direction: column; }
+  .relationship-snapshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
